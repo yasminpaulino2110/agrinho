@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte - Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Agro Forte</div>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Futuro Sustentável: Equilíbrio entre Produção e Meio Ambiente</h1>
+        <p>Promovendo agricultura forte com consciência ambiental.</p>
+        <button onclick="scrollToSection('sobre')">Saiba Mais</button>
+    </section>
+
+    <section id="sobre" class="about">
+        <h2>Sobre o Agro Forte</h2>
+        <p>O Agro Forte é um projeto dedicado a unir produtividade agrícola e sustentabilidade. Buscamos soluções que garantam o futuro do campo e da natureza.</p>
+    </section>
+
+    <section id="projetos" class="projects">
+        <h2>Projetos Sustentáveis</h2>
+        <div class="project-cards">
+            <div class="card">
+                <h3>Plantio Consciente</h3>
+                <p>Uso de técnicas agrícolas que preservam o solo e reduzem impactos ambientais.</p>
+            </div>
+            <div class="card">
+                <h3>Energia Renovável</h3>
+                <p>Incorporação de energia solar e eólica nas fazendas para reduzir emissões de carbono.</p>
+            </div>
+            <div class="card">
+                <h3>Gestão de Água</h3>
+                <p>Sistemas inteligentes para uso racional e sustentável da água.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <h2>Contato</h2>
+        <form id="contactForm">
+            <input type="text" name="nome" placeholder="Seu nome" required>
+            <input type="email" name="email" placeholder="Seu email" required>
+            <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Agro Forte - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
